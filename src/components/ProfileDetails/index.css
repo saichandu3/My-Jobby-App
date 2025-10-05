@@ -1,0 +1,68 @@
+.profile-deatils-section {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png'); /* Background image for the profile card */
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px; /* Space before the first separator/filter group */
+  min-height: 200px; /* Ensure a consistent height for visual stability */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Align content to the bottom of the card */
+}
+
+/* Success View: Profile Details */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.profile-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 35px; /* Circular image */
+  margin-bottom: 10px;
+}
+
+.profile-name {
+  color: #6366f1; /* Accent color for the name */
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 5px 0;
+}
+
+.profile-bio {
+  color: #272727; /* Dark text for contrast against the background image */
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* ---------------------------------- */
+/* Failure View: Retry Button */
+/* ---------------------------------- */
+.profile-failure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; /* Matches min-height of the success view for consistent space */
+}
+
+.profile-retry-button {
+  background-color: #4f46e5; /* Primary accent color */
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 14px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.3s;
+}
+
+.profile-retry-button:hover {
+  background-color: #6366f1;
+}

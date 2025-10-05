@@ -1,0 +1,277 @@
+.job-item-details-container {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 80px 20px 40px 20px;
+  font-family: 'Roboto', sans-serif;
+  color: #ffffff;
+}
+
+@media screen and (min-width: 768px) {
+  .job-item-details-container {
+    padding: 100px 40px 40px 40px;
+    display: flex;
+    justify-content: center;
+  }
+  .job-details-success-view {
+    width: 90%;
+    max-width: 1200px;
+  }
+}
+
+.job-details-card {
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.logo-title-rating-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.company-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 4px;
+  margin-right: 15px;
+}
+
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.job-title {
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.star-icon {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.rating-text {
+  font-size: 14px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.location-package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.location-employment-container {
+  display: flex;
+  align-items: center;
+}
+
+.location-container,
+.employment-type-container {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.location-icon,
+.employment-icon {
+  color: #f8fafc;
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.location-text,
+.employment-text {
+  font-size: 14px;
+  color: #f8fafc;
+  margin: 0;
+}
+
+.package-text {
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+  margin: 0;
+  text-align: right;
+}
+
+.separator {
+  border: 1px solid #475569;
+  width: 100%;
+  margin: 15px 0;
+}
+
+.description-visit-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.description-heading {
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 500;
+  margin: 0;
+}
+
+.visit-link {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 500;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s;
+}
+
+.visit-link:hover {
+  color: #6366f1;
+}
+
+.visit-icon {
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+.job-description {
+  font-size: 14px;
+  color: #94a3b8;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.skills-heading {
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  margin-bottom: 20px;
+}
+
+.skill-image {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.skill-name {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.life-at-company-heading {
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.life-at-company-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.life-at-company-description {
+  font-size: 14px;
+  color: #94a3b8;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.life-at-company-image {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .job-title {
+    font-size: 24px;
+  }
+  .description-heading {
+    font-size: 20px;
+  }
+  .skills-heading,
+  .life-at-company-heading {
+    font-size: 20px;
+  }
+  .skill-item {
+    width: 33.33%;
+  }
+
+  .life-at-company-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .life-at-company-description {
+    width: 50%;
+    margin-right: 20px;
+    font-size: 16px;
+  }
+  .life-at-company-image {
+    width: 50%;
+    height: 300px;
+    margin-bottom: 0;
+  }
+}
+
+.similar-jobs-heading {
+  font-size: 20px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.similar-jobs-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .similar-jobs-heading {
+    font-size: 24px;
+  }
+  .similar-jobs-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
